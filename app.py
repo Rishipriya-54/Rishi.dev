@@ -115,13 +115,16 @@ def home():
             
             #Home {
              padding: 10px 20px;
-
              border-radius:60px;
+             margin:30px;
+             border:2px solid blue;
              }
              
              
              #About{
              padding:10px 20px;
+             margin:30px;
+             border:2px solid blue;
     
              border-radius:60px;
              }
@@ -129,26 +132,31 @@ def home():
              #Skills{
              padding:10px 20px;
              border-radius:60px;
+             margin:30px;
+             border:2px solid blue;
              }
              
              
              #Projects{
              padding:10px 20px;
-    
+             margin:30px;
+             border:2px solid blue;
+             
              border-radius:60px;
              }
              
              
              #Contact{
              padding:10px 20px;
-        
+             margin:30px;
+             border:2px solid blue;
              border-radius:60px;
              }
              
              
-             section:target{
+             /*section:target{
                    background-color:#00BFFF;
-                   border-radius:60px;
+                   border-radius:60px;*/
                    
              }
              section{
