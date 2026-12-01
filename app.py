@@ -221,7 +221,8 @@ def home():
         
         <section id="Home">
             <h1>My Portfolio</h1>
-            <p>Hello, I'am a Student.</p>
+            <p>Hello,I'am Y.Rishipriya</p>
+            <p> I'am a Student.</p>
             <p>Welcome To My Portfolio Website.</p>
             <p>Python & Web Development learner.</p>
             
