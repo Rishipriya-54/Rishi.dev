@@ -14,19 +14,19 @@ def home():
         msg = request.form.get("message", "").strip()
 
         if not name or not email or not msg:
-            message = "Please enter full details."
+            message = "⚠️ Please enter full details."
 
         elif len(name) < 3:
-            message = "Name must contain at least 3 characters."
+            message = "⚠️ Name must contain at least 3 characters."
 
         elif len(msg) > 500:
-            message = "Message should not exceed 500 characters."
+            message = "👆 Message should not exceed 500 characters."
 
         elif "@" not in email:
-            message = "Please enter a valid email."
+            message = " ⚠️ Please enter a valid email."
 
         else:
-            message = f"Thank you {name}for contacting me!"
+            message = f"Thank you {name} 😊 for contacting me!"
 
         print(name)
         print(email)
@@ -241,11 +241,11 @@ def home():
             
             
             <div class="buttons">
-            <button>Python</button>
-            <button>HTML</button>
-            <button>Flask</button>
-            <button>C</button>
-            <button>C++</button>
+            <button>🐍 Python</button>
+            <button>🌐 HTML</button>
+            <button>🍶 Flask</button>
+            <button>©️ C</button>
+            <button>💠 C++</button>
             </div>
            
             
@@ -255,15 +255,15 @@ def home():
             <h2>My Projects</h2>
 
             <div class="buttons">
-                <button><p>Portfolio </p></button>
-                <button><p>Pygame </p></button>
+                <button><p>🌐 Portfolio </p></button>
+                <button><p>🎮 Pygame </p></button>
             </div>
         </section>
 
         <section id="Contact">
             <h2>Contact Me</h2>
             <p>If you want to get  more information about me!</p>
-            <p>You can contact me here↓</p>
+            <p>📩 You can contact me here↓</p>
 
             <form method="POST">
 
