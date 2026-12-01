@@ -115,34 +115,33 @@ def home():
             
             #Home {
              padding: 10px 20px;
-             background-color:#20243a;
+
              border-radius:60px;
              }
              
              
              #About{
              padding:10px 20px;
-             background-color:#20243a;
+    
              border-radius:60px;
              }
              
              #Skills{
              padding:10px 20px;
-             background-color:#20243a;
              border-radius:60px;
              }
              
              
              #Projects{
              padding:10px 20px;
-             background-color:#20243a;
+    
              border-radius:60px;
              }
              
              
              #Contact{
              padding:10px 20px;
-             background-color:#20243a;
+        
              border-radius:60px;
              }
              
