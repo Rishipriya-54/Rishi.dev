@@ -26,7 +26,7 @@ def home():
             message = "Please enter a valid email."
 
         else:
-            message = "Thank you for contacting me!"
+            message = f"Thank you {name}for contacting me!"
 
         print(name)
         print(email)
